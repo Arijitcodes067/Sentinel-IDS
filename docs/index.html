@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sentinel IDS · Network monitoring</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
+<body>
+<header><nav>
+<strong><svg viewBox="0 0 32 36" width="32" fill="none" stroke="#61e9c3" stroke-width="2.5" stroke-linejoin="round"><path d="M16 2 30 7v10q0 10-14 17Q2 27 2 17V7Z"/><path d="M5 18h6l3-8 4 15 3-7h6"/></svg>Sentinel <span>IDS</span></strong>
+<button id="overview" class="active">Overview</button><button id="alerts">Alerts</button>
+<button id="guide">Sensor setup</button><a href="https://github.com/Arijitcodes067/Sentinel-IDS" target="_blank" rel="noopener">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="heading"><div><h1>Network overview</h1><div class="sub"><b id="mode">Connecting</b><span id="state" role="status"></span></div></div>
+<div class="actions"><button id="pause">Ⅱ　Pause</button><button id="export"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export CSV</button></div></section>
+<div id="summary">
+<section id="metrics"></section>
+<section id="plots">
+<article><div class="row"><h2>Network traffic</h2><select id="range" aria-label="Monitoring window"><option value="60">Last 60 seconds</option><option value="300">Last 5 minutes</option></select></div>
+<div class="legend"><span>Packets / sec</span><span>Alert detected</span></div>
+<div id="plot"><svg id="graph" role="img" aria-label="Packet rate over time"></svg><output hidden></output></div></article>
+<article><h2>Protocol distribution</h2><div class="mix"><div id="ring"><div><strong></strong>Packets</div></div><div id="protocols"></div></div></article>
+</section></div>
+<article id="feed"><div class="row"><h2>Recent alerts</h2><select aria-label="Filter severity" id="filter"><option>All severities</option><option>High</option><option>Medium</option><option>Low</option></select></div>
+<div class="scroll"><table><thead><tr><th>Time</th><th>Severity</th><th>Detection</th><th>Source IP</th><th>Destination IP</th><th></th></tr></thead><tbody></tbody></table></div>
+<button id="more">View all alerts →</button></article>
+<footer><span id="model"></span><span>Sentinel IDS　/　Passive monitoring</span></footer>
+</main>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form><div id="detail"></div></dialog>
+</body></html>
