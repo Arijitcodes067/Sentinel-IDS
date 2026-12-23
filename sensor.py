@@ -9,7 +9,7 @@ from aiohttp import web
 from scapy.all import IP, IPv6, TCP, UDP, ICMP, PcapReader, AsyncSniffer
 from sklearn.ensemble import IsolationForest
 
-DOCS = Path(__file__).parent / 'docs'
+DOCS = Path(__file__).parent
 ORIGIN = 'http://127.0.0.1:8765'
 
 

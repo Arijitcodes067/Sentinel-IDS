@@ -20,7 +20,7 @@ python sample.py
 python sensor.py --pcap sample.pcap
 ```
 
-Open **http://127.0.0.1:8765/**. The sample starts immediately, with the first scan alert about 34 seconds in. Open sample.pcap in Wireshark to compare the events. The generator only writes a file. It never sends packets. It also regenerates docs/demo.json from that synthetic file.
+Open **http://127.0.0.1:8765/**. The sample starts immediately, with the first scan alert about 34 seconds in. Open sample.pcap in Wireshark to compare the events. The generator only writes a file. It never sends packets. It also regenerates demo.json from that synthetic file.
 
 Stop with Ctrl+C. To replay your own trusted Wireshark capture, run `python sensor.py --pcap /path/to/capture.pcapng`. For live monitoring on an authorised interface with OS capture permissions, run `python sensor.py --interface en0` (replace en0 with your interface). Avoid running the web server as root. The local service uses loopback and checks the WebSocket origin. Use it on a trusted machine. Keep real captures and alert exports private.
 
@@ -48,4 +48,4 @@ Connection attempts cannot establish login failure or compromise. Bursts may be 
 
 ## Publishing
 
-GitHub Pages serves the docs directory on main. Only publish synthetic summaries there. The public site needs no backend or third-party scripts.
+GitHub Pages serves the repository root on main. Only publish synthetic summaries there. The public site needs no backend or third-party scripts.
